@@ -1,0 +1,78 @@
+body{
+    background-image: url("Gemini_Generated_Image_avndl7avndl7avnd.png");
+}
+
+.card {
+    display: flex;
+    justify-content: center;
+}
+
+img {
+    width: 40vh;
+}
+.arriba{
+    display: flex;
+    justify-content: center;
+    margin: 0px;
+}
+div{
+    display: flex;
+    justify-content: center;
+    margin: 25px;
+
+}
+p{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+h1{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+h2{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+nav{
+    display: flex;
+    justify-content: center;
+    margin: 10px;
+}
+a {
+  display: inline-block;
+  color: rgb(89, 125, 202);
+  background-color: #00fbff;
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+
+  transition: background-color 0.3s ease;
+  margin: 10px;
+}
+
+a:hover {
+  background-color: #069696;
+  transform: translateY(-2px);
+  background-color: #069696;
+  box-shadow: 0 0 10px #069696, 0 0 20px #069696, 0 0 30px #069696;
+}
+img:hover {
+  transform: translateY(-5px);
+  transition: transform 0.3s ease;
+}
+.uno {
+  display: inline-block;
+  color: rgb(89, 125, 202);
+  background-color: #00fbff;
+  text-decoration: none;
+  padding: 12px 32px;
+  border-radius: 6px;
+
+  transition: background-color 0.3s ease;
+  margin: 10px;
+  position: relative;
+  left: 500px;
+}
